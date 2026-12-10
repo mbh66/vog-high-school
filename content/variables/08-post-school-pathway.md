@@ -2,6 +2,7 @@
 title: "Variable 08: Post-School Pathway"
 status: draft-v0.1
 date: 2026-09-14
+updated: 2026-12-10
 tags:
   - variable
   - decision-tool
@@ -17,7 +18,9 @@ The answer shapes everything upstream. A family aiming at medical school needs M
 
 ### University (bachelor's degree)
 
-Requires an NSC with a Bachelor pass: a minimum of 50% in four subjects and 30% in two others (beyond Life Orientation), with at least four subjects from the designated list. In practice, competitive programmes (medicine, engineering, actuarial science, law at top institutions) require 70% to 80%+ in prerequisite subjects.
+Requires an NSC with a [[glossary/bachelor-pass|Bachelor pass]]: at least 30% in the university's language of learning and teaching, and at least 50% in four 20-credit subjects [IC]. The old list of "designated subjects" was revoked on 2 March 2018, so any 20-credit NSC subject now counts towards the four, including Agricultural Sciences, Agricultural Management Practices, Agricultural Technology and Tourism [IC]. The current rule is Government Notice 1369 (Government Gazette 42100, 14 December 2018) [IC].
+
+The Bachelor pass only lets a learner apply. Each university and faculty sets its own subject rules on top of it, and these decide which doors are open [IC]. At Stellenbosch, for example, the BScAgric, Conservation Ecology and Forestry degrees ask for Mathematics at 60% and Physical Sciences at 50% [MS]. In practice, competitive programmes (medicine, engineering, actuarial science, law at top institutions) require 70% to 80% or more in prerequisite subjects.
 
 The school's role: produce strong marks in the right subjects. This pathway favours schools with experienced teachers, rigorous assessment, and a culture of academic preparation. It favours Mathematics over Mathematical Literacy, and it requires that the school offers the subjects the target programme demands.
 
@@ -53,6 +56,8 @@ Some families plan for a gap year (structured or informal) before tertiary study
 
 For valley families planning an international pathway, the high school's role is to produce strong academic results and help the child assemble an application that includes extracurricular depth, community engagement, and (for US applications) a compelling personal narrative. The GoE citizen science work and heritage evidence programme could serve as a distinctive element in such applications.
 
+For the five high school streams and the routes each one opens, see [[options/choosing-a-stream|Choosing a High School Stream]].
+
 ## The question most parents avoid
 
 Many parents default to "university" as the target pathway without asking whether it is the right one for their specific child. South Africa produces more university applicants than places each year, and graduate unemployment is a real phenomenon. At the same time, artisans, technicians, and skilled trades workers are in short supply.
@@ -73,7 +78,9 @@ The best position is a school that keeps multiple doors open through Grade 10 an
 
 | Claim                                                                  | Status                                                                                        |
 | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| NSC Bachelor pass requirements                                         | IC (DBE policy)                                                                               |
+| NSC Bachelor pass requirements                                         | IC (Government Notice 1369, Government Gazette 42100, 14 December 2018)                       |
+| Designated subject list revoked; agricultural subjects and Tourism count | IC (Government Gazette 41473, 2 March 2018; Government Notice 1369)                         |
+| Stellenbosch agriculture, conservation ecology and forestry subject rules | MS (Stellenbosch University admissions booklet 2027, May 2026)                              |
 | DBE, IEB, SACAI carry equal weight for university admission            | IC (Umalusi, SACAI, multiple sources; see [[04-curriculum-and-examination-body\|Variable 4]]) |
 | Boland TVET has a Caledon campus                                       | IC (college website, Varsitywise, Fundiconnect)                                               |
 | Caledon campus programmes (Office Admin, Management, Tourism, ECD)     | IC (Boland TVET Semester 2 2026 listing)                                                      |

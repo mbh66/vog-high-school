@@ -58,6 +58,12 @@ The current **immediate** options include:
 
 - [[emil-weder|Emil Weder Secondary (Genadendal)]] 
 - [[overberg-high|Overberg High / Hoërskool Overberg (Caledon)]]
+- [[options/immediate/agulhas-school-of-skills|Agulhas School of Skills (Napier)]] (School of Skills, with a hostel)
+- [[options/immediate/curro-hermanus|Curro Hermanus High School]]
+- [[options/immediate/hermanus-high|Hermanus High School]]
+- [[options/immediate/generation-schools-hermanus|Generation Schools Hermanus]] (Cambridge or Sí)
+- [[options/immediate/greyton-house|Greyton House (Grade 8-9)]]
+- [[options/immediate/applewood-grabouw|Applewood, Grabouw]] (high school announced for 2027)
 - [[glossary/online-schooling|Online/distance schooling]] (multiple providers)
 - [[silverwood-high|Silverwood School]] (proposed, if constituted)
 - [[glossary/microschool|Microschool or learning pod]] (parent-organised)

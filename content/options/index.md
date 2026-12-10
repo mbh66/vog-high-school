@@ -15,7 +15,7 @@ The options available to valley families fall into three categories, separated b
 
 These are schools and schooling models a family can enrol in from 2028. They exist now (or, in Silverwood's case, are proposed for launch by then). A family reading this site in preparation for a Grade 8 decision can act on any of these.
 
-The immediate options include Emil Weder Secondary, Overberg High / Hoërskool Overberg (dual-medium, with boarding), Greyton House (Grade 8-9), online/distance schooling, boarding schools further afield, a parent-organised microschool, and the proposed Silverwood School. Each has a full profile page assessed against all ten decision variables.
+The immediate options include Emil Weder Secondary, Overberg High / Hoërskool Overberg (dual-medium, with boarding), Greyton House (Grade 8-9), Agulhas School of Skills in Napier (with a hostel, for learners who need a practical curriculum), Curro Hermanus, Hermanus High School, Generation Schools Hermanus, Applewood in Grabouw (high school announced for 2027), online/distance schooling, boarding schools further afield, a parent-organised microschool, and the proposed Silverwood School. Each has a full profile page assessed against all ten decision variables.
 
 ## [[options/long-term/index|Long-term options]]
 
@@ -29,11 +29,15 @@ These are supplementary programmes, extra-curricular offerings, and enrichment a
 
 A partial option might be an after-school science programme, a weekend arts or coding workshop, a sports league, a mentorship scheme, a holiday intensive, or a structured community service placement. Each profile states what the offering covers, who runs it, what it costs, and which gaps in the ten decision variables it addresses.
 
+## [[options/choosing-a-stream|Choosing a high school stream]]
+
+Before comparing schools, it helps to know the five streams a learner could follow through Grades 8 to 12: academic, technical-vocational, technical-occupational, sport and the arts, and a proposed nature-based stream. This page sets them side by side, with who each would suit.
+
 ## How to read these profiles
 
 Every profile in all three categories follows the same [[tools/template|template]], structured around the ten decision variables. The summary table at the top gives a quick read. The variable-by-variable assessment gives the detail. The "Best fit" section states who the option suits. The "Key unknowns" section lists what still needs verifying.
 
-For immediate options, the [[options/immediate/index|comparison table]] shows all seven side by side.
+For immediate options, the [[options/immediate/index|comparison table]] shows all twelve side by side.
 
 Evidence standards apply across all three categories. 
 - **IC** (Independently Corroborated) means confirmed through independent sources. 

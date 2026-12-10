@@ -37,13 +37,18 @@ These ten pages cover the decisions every family works through when choosing a h
 
 Options are organised into three categories by timeline and scope.
 
+- [Choosing a High School Stream](https://hs.valleyofgrace.co.za/options/choosing-a-stream): The five streams a valley learner could follow through Grades 8 to 12 (academic, technical-vocational, technical-occupational, sport and the arts, and a proposed nature-based stream), with who each would suit and the nearest school. Draft; not yet checked by the schools named.
+
 ### Immediate options
 
 Schools and schooling models a family can enrol in from 2028. Each page profiles the option against all ten variables, with a summary table, variable-by-variable assessment, best-fit analysis, and key unknowns.
 
 - [Emil Weder Secondary](https://hs.valleyofgrace.co.za/options/immediate/emil-weder): Genadendal. Government school. Afrikaans-medium. The only operational high school in the valley. Lowest cost. Strongest diversity. Language barrier for English-speaking families.
 - [Overberg High / Hoërskool Overberg](https://hs.valleyofgrace.co.za/options/immediate/overberg-high): Caledon. Dual-medium public school (English and Afrikaans streams) with boarding facilities. ~492 learners. Quintile 5. 35 km from Greyton. Day attendance R19,000 to R86,000/year; boarding R30,000 to R70,000/year.
+- [Agulhas School of Skills](https://hs.valleyofgrace.co.za/options/immediate/agulhas-school-of-skills): Napier. Public School of Skills with a hostel, about 75 km from Greyton. Half general, half occupational subjects (woodwork, welding, mixed farming). Ends in the General Education Certificate (NQF 1), not matric. For learners who cannot cope in the mainstream curriculum; placement through the education district. Fees TBV.
 - [Greyton House (Grade 8-9)](https://hs.valleyofgrace.co.za/options/immediate/greyton-house): Greyton. Registered independent school (ISASA member). English-medium. Currently Grade R to 7; WCED registration covers Grades 8 and 9. Subject to board clearance. Covers senior phase only; a transfer is required for FET (Grade 10-12).
+- [Hermanus High School](https://hs.valleyofgrace.co.za/options/immediate/hermanus-high): Eastcliff, Hermanus. Dual-medium public school (English and Afrikaans), Quintile 5, about 1,000 learners. About 80 km from Greyton; no hostel or valley transport found. R26,442/year fees (2024). Wide subject range; Dance, Design and Visual Arts as extra subjects.
+- [Generation Schools Hermanus](https://hs.valleyofgrace.co.za/options/immediate/generation-schools-hermanus): Hermanus. Independent school from 18 months to school exit, formerly Hermanus Montessori. Montessori-inspired early years; high school pathways are Cambridge (IGCSE, AS Level) or Sí (UK vocational diplomas), not the NSC. About 80 km from Greyton. R73,500 to R92,340/year (2024, with lunch).
 - [Online / Distance Schooling](https://hs.valleyofgrace.co.za/options/immediate/online-schooling): Child studies from home using an accredited digital platform. English-medium. CAPS via SACAI. No commute, no physical peer group. R6,000 to R36,000/year depending on provider.
 - [Silverwood High (Proposed)](https://hs.valleyofgrace.co.za/options/immediate/silverwood-high): English-medium, Waldorf-inspired, CAPS-compliant independent school, integrated with the Overberg BioHub. Not yet constituted. All claims MS and TBV with the founders.
 - [Microschool / Learning Pod](https://hs.valleyofgrace.co.za/options/immediate/microschool): Parent-organised collective home education using an accredited online provider, a shared facilitator, and a local venue. Not a registered school.

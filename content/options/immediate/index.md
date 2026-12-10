@@ -32,9 +32,17 @@ Where information is missing, the page says so and names the verification step. 
 **[[overberg-high|Overberg High / Hoërskool Overberg]]** — Caledon. Dual-medium public school (English and Afrikaans streams) with boarding facilities. ~492 learners. Quintile 5. 35 km from Greyton. The nearest public high school with English-medium instruction. Transport or boarding required.
 
 
+## Napier option
+
+**[[options/immediate/agulhas-school-of-skills|Agulhas School of Skills]]**: Napier. Public School of Skills with a hostel, about 75 km from Greyton. Half general subjects, half occupational subjects such as woodwork, welding and mixed farming. Ends in the General Education Certificate (NQF 1), not matric. For learners who cannot cope in the mainstream curriculum; placement is through the education district. Likely Afrikaans-medium.
+
 ## Hermanus and Elgin options
 
 **[[options/immediate/curro-hermanus|Curro Hermanus High School]]** — Sandbaai, Hermanus. Independent school (Curro Group). English and Afrikaans. IEB examination. Max 25 per class. ~80 km from Greyton, but school bus collects from Caledon (35 km). ~R88,000/year fees; ~R107,000 to R136,000/year total with lift club to Caledon.
+
+**[[options/immediate/hermanus-high|Hermanus High School]]**: Eastcliff, Hermanus. Dual-medium public school (English and Afrikaans), Quintile 5, about 1,000 learners. About 80 km from Greyton; no hostel or transport from the valley found. R26,442/year fees (2024). Wide subject range, with Dance, Design and Visual Arts as extra subjects.
+
+**[[options/immediate/generation-schools-hermanus|Generation Schools Hermanus]]**: Hermanus. Independent school from 18 months to school exit, formerly Hermanus Montessori. Montessori-inspired early years; high school pathways are Cambridge (IGCSE, AS Level) or Sí (UK vocational diplomas), not the NSC. About 80 km from Greyton. R73,500 to R92,340/year (2024, with lunch).
 
 **[[applewood-grabouw|Applewood, Grabouw]]** — Grabouw (Elgin Valley). Independent school (est. 1998). English-medium. Currently primary only (Grade R to 7); high school announced for 2027. Inquiry-based, outdoor-oriented pedagogy in the Kogelberg Biosphere Reserve. ~80 km from Greyton. All high school details TBV.
 
@@ -53,7 +61,10 @@ Where information is missing, the page says so and names the verification step. 
 | Greyton House (Gr 8-9) | English | In-valley | TBV (fees not set) | Independent | Valley (Greyton) |
 | Microschool | English | In-valley | R40,000 to R95,000 | Home education | Small local group |
 | Overberg High / Hoërskool Overberg | English & Afrikaans | Caledon (35 km) | R19,000 to R86,000 (day); R30,000 to R70,000 (boarding) | Public (day & boarding) | Caledon |
+| Agulhas School of Skills | Afrikaans (TBV) | Napier (~75 km; hostel) | TBV (fees and hostel not found) | Public School of Skills | Overberg-wide, boarders |
 | Curro Hermanus | English & Afrikaans | Hermanus (~80 km; bus from Caledon) | R107,000 to R136,000 (lift club + bus) | Independent (IEB) | Hermanus |
+| Hermanus High School | English & Afrikaans | Hermanus (~80 km; no hostel found) | R26,442 fees (2024) plus accommodation or transport (TBV) | Public | Hermanus |
+| Generation Schools Hermanus | English (TBV) | Hermanus (~80 km) | R79,000 to R98,000 (2024) plus transport (TBV) | Independent (Cambridge or Sí) | Hermanus |
 | Applewood, Grabouw | English | Grabouw (~80 km) | TBV (~R100,000 to R170,000 est.) | Independent (TBV) | Grabouw/Elgin |
 | Online schooling | English | Home | R25,000 to R55,000 | Distance provider | None (constructed) |
 | Boarding school | English | 90 to 150+ km | R100,000 to R450,000+ | Independent | School community |
